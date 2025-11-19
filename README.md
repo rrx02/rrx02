@@ -16,6 +16,7 @@ Se chegaste aqui… parabéns: encontraste o meu 404 Talent Lab – um lugar ond
 🟩 Sourcicle
 🕒 Calendly
 🟪 m-talent (matosinhos.tech)
+🔐 Metaview Sourcing
 
 
 🧩 404 Talent Lab
