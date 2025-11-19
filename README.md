@@ -1,16 +1,23 @@
-## Hi there 👋
+## 🍩 Hey, I’m Mr. Purple — your friendly AI-powered Recruiter!  
 
-<!--
-**rrx02/rrx02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub!
+Se chegaste aqui… parabéns: encontraste o meu 404 Talent Lab – um lugar onde misturo AI + Recruiting + caos organizado, tudo com a mesma energia do Homer a correr atrás de donuts.
 
-Here are some ideas to get you started:
+🧠 What I’m into right now  
+🤖 AI for Recruiting — automations, sourcing hacks, prompt engineering  
+🕵️ Talent Sourcing — smart searches   
+🧪 Testing AI tools (so you don’t have to)  
+🎨 Turning boring recruiting workflows into something fun  
+🍿 Obviously… The Simpsons  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧰 AI Tools I’m Testing (and my totally honest opinions)
+🟦 AmazingHiring
+🟧 Juicebox
+🟩 Sourcicle
+🕒 Calendly
+🟪 m-talent (matosinhos.tech)
+
+
+🧩 404 Talent Lab
+Where I break things, build things, and experiment with AI + Recruiting.
+Check it here: https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7315350735062228992  
